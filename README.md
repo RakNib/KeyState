@@ -122,6 +122,43 @@ An independent BPM box displayed next to the summary box:
 
 ---
 
+## Build
+
+### Prerequisites
+
+- Windows
+- Visual Studio 2022 or 2026 with the **Desktop development with C++** workload
+- Windows SDK
+- CMake 3.24 or later (4.2 or later for Visual Studio 2026)
+- Internet connection for the initial dependency download
+
+Dear ImGui is automatically downloaded during CMake configuration. Version [v1.91.9b](https://github.com/ocornut/imgui/releases/tag/v1.91.9b) is pinned for compatibility with the existing font APIs.
+
+### Build from Source
+
+Run the following commands from the repository root.
+
+**Visual Studio 2022:**
+
+```bat
+cmake -S . -B build -G "Visual Studio 17 2022" -A x64
+cmake --build build --config Release
+```
+
+**Visual Studio 2026:**
+
+```bat
+cmake -S . -B build -G "Visual Studio 18 2026" -A x64
+cmake --build build --config Release
+```
+
+The executable will be available at:
+
+`build/bin/Release/KeyState.exe`
+
+Configuration JSON files are automatically created next to the executable on first run.
+
+---
 ## Tech Stack
 
 | Component | Details |

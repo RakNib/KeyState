@@ -11,3 +11,5 @@
 
 # 保留项目说明文件
 !/README.md
+
+!/CMakeLists.txt
